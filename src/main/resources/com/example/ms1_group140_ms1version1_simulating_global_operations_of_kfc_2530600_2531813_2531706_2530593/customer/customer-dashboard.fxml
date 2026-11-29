@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="550.0" prefWidth="750.0" spacing="20" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="customer.CustomerController">
+
+    <padding>
+        <Insets bottom="30.0" left="40.0" right="40.0" top="30.0" />
+    </padding>
+
+    <Label style="-fx-font-size: 27px; -fx-font-weight: bold; -fx-text-fill: #c41230;" text="KFC CUSTOMER DASHBOARD" />
+
+    <Label fx:id="welcomeLabel" style="-fx-font-size: 18px; -fx-text-fill: #333333;" text="Welcome!" />
+
+    <HBox alignment="CENTER" prefWidth="680.0" spacing="15.0">
+        <Button onAction="#browseMenuButtonOnAction" prefHeight="45.0" prefWidth="180.0" text="Browse Menu" />
+        <Button onAction="#viewCartButtonOnAction" prefHeight="45.0" prefWidth="180.0" text="My Cart" />
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="15.0">
+        <Button onAction="#trackOrderButtonOnAction" prefHeight="45.0" prefWidth="180.0" text="Track My Order" />
+        <Button onAction="#orderHistoryButtonOnAction" prefHeight="45.0" prefWidth="180.0" text="Order History" />
+    </HBox>
+
+    <Button onAction="#signOutButtonOnAction" prefHeight="40.0" prefWidth="150.0" style="-fx-background-color: #c41230; -fx-text-fill: white;" text="Sign Out" />
+
+</VBox>
