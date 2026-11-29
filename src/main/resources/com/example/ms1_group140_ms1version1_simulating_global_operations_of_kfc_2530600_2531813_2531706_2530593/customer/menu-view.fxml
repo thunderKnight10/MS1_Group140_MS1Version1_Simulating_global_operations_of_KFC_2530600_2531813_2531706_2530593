@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="600.0" prefWidth="850.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="customer.MenuController">
+
+    <children>
+
+        <Label layoutX="300.0" layoutY="25.0" style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #c41230;" text="KFC MENU" />
+
+        <Label layoutX="275.0" layoutY="68.0" text="Discover your favourite meals" />
+
+        <Label layoutX="55.0" layoutY="125.0" text="Search Food:" />
+
+        <TextField fx:id="enterFoodNameTextField" layoutX="165.0" layoutY="120.0" prefWidth="260.0" promptText="Enter food name" />
+
+        <Button layoutX="445.0" layoutY="120.0" onAction="#searchButtonOnAction" prefWidth="100.0" text="Search" />
+
+        <Label layoutX="55.0" layoutY="175.0" text="Category:" />
+
+        <ComboBox fx:id="selectCategoryComboBox" layoutX="165.0" layoutY="170.0" prefWidth="260.0" promptText="Select Category" />
+
+        <Label layoutX="55.0" layoutY="225.0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #c41230;" text="Available Menu Items" />
+
+        <TableView fx:id="menuTableTableView" layoutX="55.0" layoutY="260.0" prefHeight="190.0" prefWidth="740.0">
+
+            <columns>
+                <TableColumn fx:id="itemNameTableCol" prefWidth="240.0" text="Item Name" />
+
+                <TableColumn fx:id="categoryTableCol" prefWidth="200.0" text="Category" />
+
+                <TableColumn fx:id="priceTableCol" prefWidth="150.0" text="Price" />
+
+                <TableColumn fx:id="availabilityTableCol" prefWidth="149.0" text="Availability" />
+            </columns>
+
+        </TableView>
+
+        <Label layoutX="55.0" layoutY="475.0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #c41230;" text="Selected Item Details" />
+
+        <Label fx:id="detailsLabel" layoutX="55.0" layoutY="510.0" prefHeight="35.0" prefWidth="740.0" text="Select an item to view its details." />
+
+        <Button layoutX="55.0" layoutY="555.0" onAction="#backButtonOnAction" prefWidth="100.0" text="Back" />
+
+    </children>
+
+</AnchorPane>
