@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="320.0" prefWidth="479.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulationofkfcoperation.CashierDashboardViewControler">
+   <children>
+      <Button layoutX="194.0" layoutY="99.0" mnemonicParsing="false" onAction="#handleViewMenuButton" text="View Menu" />
+      <Text layoutX="121.0" layoutY="51.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Cashier Dashoard">
+         <font>
+            <Font size="28.0" />
+         </font>
+      </Text>
+      <Button layoutX="201.0" layoutY="182.0" mnemonicParsing="false" onAction="#handleNewOrderButton" text="New Order" />
+   </children>
+</AnchorPane>

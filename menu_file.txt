@@ -1,0 +1,6 @@
+M01|Zinger Burger|Burgers|120|true
+M02|Hot & Crispy Chicken (2pc)|Chicken Buckets|220|true
+M03|Twister Wrap|Wraps|150|true
+M04|French Fries|Sides|130|true
+M05|Pepsi Regular|Drinks|20|true
+M06|MOJO Regular|Drinks|20|False

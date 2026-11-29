@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="518.0" prefWidth="781.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulationofkfcoperation.NewOrderViewController">
+   <children>
+      <ComboBox fx:id="MenuitemCombobox" layoutX="53.0" layoutY="35.0" prefWidth="150.0" promptText="MENU ITEM" />
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Text" />
+      <Text layoutX="41.0" layoutY="114.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Quantity" />
+      <TextField fx:id="QuantityTextfield" layoutX="98.0" layoutY="97.0" />
+      <TableView fx:id="OrderItemTableView" layoutX="378.0" layoutY="24.0" prefHeight="347.0" prefWidth="389.0">
+        <columns>
+          <TableColumn fx:id="OrderItemNameCol" prefWidth="106.0" text="NAME" />
+          <TableColumn fx:id="OrderItemQuantityCol" prefWidth="77.0" text="QUANTITY" />
+            <TableColumn fx:id="OrderItemPerItemPriceCol" prefWidth="92.0" text="PER ITEM PRICE" />
+            <TableColumn fx:id="OrderItemSubTotalCol" prefWidth="113.0" text="SUB TOTAL" />
+        </columns>
+      </TableView>
+      <Label fx:id="TotalAmountLabel" layoutX="394.0" layoutY="382.0" prefHeight="59.0" prefWidth="358.0" text="TOTAL AMOUNT :" />
+      <Button layoutX="35.0" layoutY="141.0" mnemonicParsing="false" onAction="#handelAddToOrderButton" text="ADD TO ORDER" />
+      <Button layoutX="178.0" layoutY="141.0" mnemonicParsing="false" onAction="#handelCalculateTotalButton" text="CALCULATE TOTAL" />
+      <ComboBox fx:id="DiscountComboBox" layoutX="13.0" layoutY="184.0" prefWidth="150.0" promptText="DISCOUNT" />
+      <Button layoutX="178.0" layoutY="185.0" mnemonicParsing="false" onAction="#handelApplyDiscountButton" text="APPLY DISCOUNT" />
+      <ComboBox fx:id="PaymentComboBox" layoutX="23.0" layoutY="233.0" prefWidth="150.0" promptText="PAYMENT" />
+      <Label fx:id="PayableAmountLabel" layoutX="14.0" layoutY="266.0" prefHeight="59.0" prefWidth="358.0" text="PAYABLE AMOUNT :" />
+      <Button layoutX="14.0" layoutY="358.0" mnemonicParsing="false" onAction="#hanedlGenerateReciptButton" text="GENERATE RECIPT" />
+      <Button layoutX="152.0" layoutY="358.0" mnemonicParsing="false" onAction="#handelViewReciptButton" text="VIEW RECIPT" />
+      <Button layoutX="14.0" layoutY="399.0" mnemonicParsing="false" onAction="#handelSentToKitchenButton" text="SENT TO KITCHEN" />
+      <Text layoutX="23.0" layoutY="478.0" strokeType="OUTSIDE" strokeWidth="0.0" />
+      <TextField fx:id="ReciptIdOfCancelationTextField" layoutX="25.0" layoutY="441.0" promptText="RECIPT ID OF CANCELATION ORDER" />
+      <Button layoutX="198.0" layoutY="441.0" mnemonicParsing="false" onAction="#handelCancelOrderButton" text="CANCEL ORDER" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,2 @@
+ORD-58987|2026-11-27|23:15:58.988840|Ready|17.97|1.797|16.173|M01:Zinger Burger:Burgers:5.99:3
+ORD-55993|2026-11-29|10:07:35.995611|Preparing|1600.0|160.0|1440.0|M01:Zinger Burger:Burgers:120.0:6;M02:Hot & Crispy Chicken (2pc):Chicken Buckets:220.0:4
