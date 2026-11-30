@@ -39,7 +39,6 @@ public class TodaysOrderViewControler {
         handelTodaysorderrefresh();
     }
 
-    // 1. Refresh table with today's orders
     @FXML
     public void handelTodaysorderrefresh() {
         String today = LocalDate.now().toString();
@@ -76,7 +75,7 @@ public class TodaysOrderViewControler {
         TodaysorderDetailsLabel.setText("Order not found.");
     }
 
-    // 3. View status of order
+    
     @FXML
     public void handelTodaysSearchStatusbutton() {
         String id = TodaysOrderOrderId.getText();
@@ -96,7 +95,7 @@ public class TodaysOrderViewControler {
         TodaysorderDetailsLabel.setText("Select an order or type an Order ID.");
     }
 
-    // 4. Ready -> Completed
+   
     @FXML
     public void handelTodaysOrderCompletebutton() {
         String id = TodaysOrderOrderId.getText();
